@@ -53,9 +53,11 @@ Recommendations for mitigating vulnerabilities and improving security.<br>`,
         "project-evilbox-title": "EVILBOX: ONE",
         "project-evilbox-desc": `EVILBOX: ONE is a cybersecurity Capture The Flag (CTF) competition platform. In this task, the objective is to obtain both the user flag and the root flag. (<a href="https://drive.google.com/file/d/1FdqM9bw7eqV5HDgHGl1gEvHjP3TdKfkW/view?usp=sharing" target="_blank">report</a>)`,
         "project-kiberplesis-title": "Kiberplēsis",
-        "project-kiberplesis-desc": `The "Kiberplēsis" competition is organized by CYBER CIRCLE. I achieved 360 points in the Kiberplēsis 2025 CTF competition, placing 80th.`,
+        "project-kiberplesis-desc": `The “Kiberplēsis” competition is organized by CYBER CIRCLE. I achieved 360 points in the Kiberplēsis 2025 CTF competition, placing 80th.`,
         "project-jangow-title": "Jangow: 1.0.1",
         "project-jangow-desc": `Jangow: 1.0.1 is a vulnerable virtual machine designed for security testing and learning penetration testing techniques.`,
+        "project-htb-title": "HTB-LAB",
+        "project-htb-desc": `HTB Labs is an online, gamified penetration testing platform where users practice ethical hacking on vulnerable virtual machines (“boxes”), capture “flags”, and build real-world cybersecurity skills. (<a href="https://docs.google.com/document/d/1fCchqTMXfWyYiAOPUPMT959ouIbQXrB9Ogt9nLZ_3Xk/edit?tab=t.0" target="_blank">example</a>)`,
         "contact-title": "How to contact me?",
         "contact-text": `To contact me, you can write me by email:<br><strong><a href="mailto:richards.grava@gmail.com" style="color: white; text-decoration: none;">richards.grava@gmail.com</a></strong>`,
         "contact-study": `I study in <a href="https://www.saldustehnikums.lv" target="_blank">Saldus Technical School</a>`,
@@ -69,14 +71,8 @@ Recommendations for mitigating vulnerabilities and improving security.<br>`,
         "news-year-and-month-1": "7 June 2025",
         "news-year-and-month-2": "8 June 2026",
         "title": "Richards Grava",
-        "news": "News",
-        "about": "About",
-        "portfolio": "Portfolio",
-        "contact": "Contact",
-        "project-htb-title": "HTB-LAB",
-        "project-htb-desc": `HTB Labs is an online, gamified penetration testing platform where users practice ethical hacking on vulnerable virtual machines ("boxes"), capture "flags", and build real-world cybersecurity skills. (<a href="https://docs.google.com/document/d/1fCchqTMXfWyYiAOPUPMT959ouIbQXrB9Ogt9nLZ_3Xk/edit?tab=t.0">example</a>)`,
-	"search-internship": "Looking for an internship from 01.02.2027 to 04.06.2027.",
-	"info": "The specific internship tasks are not yet known, but they will be provided closer to February 1st, 2027."
+        "search-internship": "Looking for an internship from 01.02.2027 to 04.06.2027.",
+        "info": "The specific internship tasks are not yet known, but they will be provided closer to February 1st, 2027."
     },
     lv: {
         name: "Ričards Grava",
@@ -135,6 +131,8 @@ Ieteikumiem ievainojamību mazināšanai un drošības uzlabošanai.<br>`,
         "project-kiberplesis-desc": `Sacensības “Kiberplēsis” organizē CYBER CIRCLE. Es ieguvu 360 punktus Kiberplēsis 2025 CTF sacensībās, ieņemot 80. vietu.`,
         "project-jangow-title": "Jangow: 1.0.1",
         "project-jangow-desc": `Jangow: 1.0.1 ir uzņēmīga virtuāla mašīna, kas paredzēta drošības testēšanai un penetrācijas testēšanas paņēmienu apgūšanai.`,
+        "project-htb-title": "HTB-LAB",
+        "project-htb-desc": `HTB Labs ir tiešsaistes spēļota penetrācijas testēšanas platforma, kurā lietotāji praktizē ētisko uzlaušanu un drošības testēšanu uz ievainojamām virtuālajām mašīnām (“boxes”), iegūst karogus (“flags”) un attīsta reālas kiberdrošības prasmes. (<a href="https://docs.google.com/document/d/1fCchqTMXfWyYiAOPUPMT959ouIbQXrB9Ogt9nLZ_3Xk/edit?tab=t.0" target="_blank">piemērs</a>)`,
         "connecting-to-github": "Savienojums ar GitHub...",
         "missing-token-title-id": "Kļūda: trūkst tokens, nosaukuma vai ID",
         "success-reload": "Veiksmīgi! Lapa tiks pārlādēta pēc 3 s.",
@@ -154,16 +152,10 @@ Ieteikumiem ievainojamību mazināšanai un drošības uzlabošanai.<br>`,
         "news-year-and-month-1": "2025. gada 7.jūnijs",
         "news-year-and-month-2": "2026. gada 8.jūnijs",
         "title": "Ričards Grava",
-        "news": "Jaunumi",
-        "about": "Par mani",
-        "portfolio": "Portfolio",
-        "contact": "Kontakti",
-        "project-htb-title": "HTB-LAB",
-"project-htb-desc": `HTB Labs ir tiešsaistes spēļota penetrācijas testēšanas platforma, kurā lietotāji praktizē ētisko uzlaušanu un drošības testēšanu uz ievainojamām virtuālajām mašīnām ("boxes"), iegūst karogus ("flags") un attīsta reālas kiberdrošības prasmes. (<a href='https://docs.google.com/document/d/1fCchqTMXfWyYiAOPUPMT959ouIbQXrB9Ogt9nLZ_3Xk/edit?tab=t.0'>piemērs</a>)`,
-	 "search-internship": "Meklēju prasksi uz 01.02.2027 - 04.06.2027",
-	 "info": "Prakses uzdevumi vēl nav zināmi, tuvāk 1.02.27 uzdevumi tiks doti."
+        "search-internship": "Meklēju praksi uz 01.02.2027 - 04.06.2027",
+        "info": "Prakses uzdevumi vēl nav zināmi, tuvāk 1.02.27 uzdevumi tiks doti."
     }
-}
+};
 
 // Current language state
 const STORAGE_KEY = 'portfolio-language';
@@ -179,18 +171,18 @@ function translate(key) {
     return translite[currentLanguage][key] || key;
 }
 
-// Toggle language function - add your translation logic here
+// Toggle language function
 function toggleLanguage() {
     currentLanguage = currentLanguage === 'en' ? 'lv' : 'en';
     localStorage.setItem(STORAGE_KEY, currentLanguage);
-    
+
     if (typeof renderPortfolio === 'function') {
         renderPortfolio();
     }
 
     // Update page content based on currentLanguage
     updatePageContent();
-    
+
     console.log('Language switched to:', currentLanguage);
 }
 
@@ -215,7 +207,7 @@ function updatePageContent() {
             element.placeholder = translite[currentLanguage][key];
         }
     });
-    
+
     // Update button label with flag icons
     const button = document.querySelector('.translate-link');
     if (button) {
