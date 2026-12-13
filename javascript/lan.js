@@ -71,7 +71,7 @@ Recommendations for mitigating vulnerabilities and improving security.<br>`,
         "news-year-and-month-1": "7 June 2025",
         "news-year-and-month-2": "8 June 2026",
         "title": "Richards Grava",
-        "search-internship": "Looking for an internship from 01.02.2027 to 04.06.2027.",
+        "search-internship": "(old)Looking for an internship from 01.02.2027 to 04.06.2027.",
         "info": "The specific internship tasks are not yet known, but they will be provided closer to February 1st, 2027."
     },
     lv: {
@@ -152,7 +152,7 @@ Ieteikumiem ievainojamību mazināšanai un drošības uzlabošanai.<br>`,
         "news-year-and-month-1": "2025. gada 7.jūnijs",
         "news-year-and-month-2": "2026. gada 8.jūnijs",
         "title": "Ričards Grava",
-        "search-internship": "Meklēju praksi uz 01.02.2027 - 04.06.2027",
+        "search-internship": "(veca ziņa)Meklēju praksi uz 01.02.2027 - 04.06.2027",
         "info": "Prakses uzdevumi vēl nav zināmi, tuvāk 1.02.27 uzdevumi tiks doti."
     }
 };
